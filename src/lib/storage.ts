@@ -17,7 +17,7 @@ export interface Database {
   bank: BankState;
 }
 
-const KEY = 'campuscash-db-v1';
+const KEY = 'budgetingby-db-v1';
 
 export async function loadDatabase(): Promise<Database> {
   try {

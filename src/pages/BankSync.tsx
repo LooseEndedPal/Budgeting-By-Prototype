@@ -28,7 +28,7 @@ export default function BankSyncPage({ bank, lastSync, transactions, onConnect, 
         <div>
           <span className="eyebrow">KEEP EVERYTHING IN ONE PLACE</span>
           <h1>Bank sync</h1>
-          <p>Pull your everyday banking into CampusCash.</p>
+          <p>Pull your everyday banking into Budgeting By.</p>
         </div>
       </div>
 
@@ -63,7 +63,7 @@ export default function BankSyncPage({ bank, lastSync, transactions, onConnect, 
               <button className="secondary-button" onClick={onDisconnect}>Disconnect</button>
             </div>
           </section>
-          <p className="sync-note">While your bank is connected, CampusCash checks for new transactions automatically once a day. Imported transactions appear in your list and spending report right away.</p>
+          <p className="sync-note">While your bank is connected, Budgeting By checks for new transactions automatically once a day. Imported transactions appear in your list and spending report right away.</p>
 
           {recentImports.length > 0 && (
             <section className="panel">

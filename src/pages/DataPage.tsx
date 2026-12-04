@@ -29,7 +29,7 @@ export default function DataPage({ transactions, onImport }: {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `campuscash-${range === 'all' ? 'all-transactions' : range}.csv`;
+    a.download = `budgetingby-${range === 'all' ? 'all-transactions' : range}.csv`;
     a.click();
     URL.revokeObjectURL(url);
     setMessage(`Exported ${rows.length} transaction${rows.length === 1 ? '' : 's'} to ${a.download}.`);
@@ -51,7 +51,7 @@ export default function DataPage({ transactions, onImport }: {
         <div>
           <span className="eyebrow">YOUR DATA, YOURS TO MOVE</span>
           <h1>Import / Export</h1>
-          <p>Move your transaction history in and out of CampusCash as a spreadsheet.</p>
+          <p>Move your transaction history in and out of Budgeting By as a spreadsheet.</p>
         </div>
       </div>
 

@@ -174,7 +174,7 @@ export default function App() {
             : page === 'bank' ? <BankSyncPage bank={db.bank.bank} lastSync={db.bank.lastSync} transactions={items} onConnect={connectBank} onDisconnect={disconnectBank} onSync={syncBank}/>
             : <DataPage transactions={items} onImport={importTransactions}/>}
         </div>
-        <footer className="footer">Made for student life <span>·</span> CampusCash prototype</footer>
+        <footer className="footer">Made for student life <span>·</span> Budgeting By prototype</footer>
       </main>
       {selected && db && (
         <TransactionModal
