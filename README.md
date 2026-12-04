@@ -17,3 +17,10 @@ A static React + TypeScript + CSS prototype for tracking student spending.
 
 ## Prototype notes
 The app reads the initial sample transactions from the JSON file. New transactions are held in React state only, so they disappear after a page refresh. Report charts use static illustrative values and are not recalculated from the transaction list. No backend or authentication is included.
+
+
+# Update Version 2.0 Final Prototype
+- Add income sources
+- Add spreadsheet compatability
+- Polished functionality
+- Added extra features to main functions
