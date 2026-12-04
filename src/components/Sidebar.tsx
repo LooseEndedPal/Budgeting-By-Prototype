@@ -14,7 +14,7 @@ const items: Array<{ id: Page; label: string; icon: typeof ReceiptText }> = [
 export default function Sidebar({ page, onNavigate }: { page: Page; onNavigate: (p: Page) => void }) {
   return (
     <aside className="sidebar">
-      <div className="brand"><div className="brand-icon"><GraduationCap size={21}/></div><span>campus<span className="brand-accent">cash</span></span></div>
+      <div className="brand"><div className="brand-icon"><GraduationCap size={21}/></div><span>Budgeting<span className="brand-accent">By</span></span></div>
       <div className="nav-label">WORKSPACE</div>
       <nav>{items.map(({ id, label, icon: Icon }) => (
         <button key={id} className={`nav-item ${page === id ? 'active' : ''}`} onClick={() => onNavigate(id)}>
