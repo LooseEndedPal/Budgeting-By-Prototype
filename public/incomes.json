@@ -1,0 +1,5 @@
+[
+ { "id": 1, "name": "Part-time job at the library", "type": "Job", "amount": 240, "date": "2026-09-04", "repeat": "biweekly" },
+ { "id": 2, "name": "Entrance scholarship", "type": "Scholarship", "amount": 500, "date": "2026-09-15", "repeat": "monthly" },
+ { "id": 3, "name": "Family support", "type": "Family support", "amount": 150, "date": "2026-10-01", "repeat": "monthly" }
+]
